@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Only add if not already present
-if ! grep -q 'source ~/dotfiles/.bashrc' ~/.bashrc 2>/dev/null; then
-	echo 'source ~/dotfiles/.bashrc' >> ~/.bashrc
-fi
+
+DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+ln -sf "$DOTFILES_DIR/.bashrc" "$HOME/.bashrc"
