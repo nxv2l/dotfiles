@@ -1,2 +1,3 @@
-#!/usr/bin/bash
-PS1_PROMPT="HELLO"
+alias die="gh codespace stop -c $CODESPACE_NAME";
+alias ..="cd ..";
+alias sayhello="echo Hello!";
